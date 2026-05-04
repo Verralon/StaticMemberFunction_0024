@@ -35,3 +35,11 @@ void angka::cetakData()
     }
     cout << endl;
 }
+int main()
+{
+    angka belajarcpp(3);
+    angka *prtBelajarcpp = new angka(5);
+    delete prtBelajarcpp;
+
+    return 0;
+}
